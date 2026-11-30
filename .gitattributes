@@ -1,0 +1,2 @@
+# A checkout on Windows keeps the line ends: the compiled-in system is read byte for byte, and sh takes no CR.
+* text=auto eol=lf
