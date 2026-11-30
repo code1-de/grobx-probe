@@ -1,0 +1,4 @@
+# The baseline processor of the architecture, whatever the building machine has: the probe compares machines. On x86-64
+# that is SSE2 only; what rustc takes for aarch64 by default is its baseline.
+[target.'cfg(target_arch = "x86_64")']
+rustflags = ["-C", "target-cpu=x86-64"]
